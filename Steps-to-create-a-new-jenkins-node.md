@@ -10,10 +10,9 @@ sudo apt install python3.8_distutils
 5) Check that 'python3' link points to python3.8 binary. Check that pip is for python3.8.
 Install the following python3 packs:
 ```
-pip config set global.break-system-packages true # for 24.04
+pip config set global.break-system-packages true # for Ubuntu 24.04
 pip install docker==6.1.3 docker-compose
-pip install -r server_requirements_1.txt
-pip install -r server_requirements_final.txt
+pip install nose
 ```
 6) Clone `https://github.com/ispras/lingvodoc.git`. Copy actual postgress dbdump into lingvodoc/docker/dbdump
 7) Try 'docker-compose up -d' within lingvodoc/docker folder

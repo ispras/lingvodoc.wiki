@@ -6,6 +6,8 @@ sudo apt install openjdk-11-jdk git xvfb jq
 sudo apt install python3.8 # and pip for python3.8
 sudo apt install python3.8_distutils
 ```
+(!) Don't remove system python e.g. python 3.12 for Ubuntu 24.04
+
 4) Ask admins to allow connection between jenkins master host e.g. 10.10.12.15 (zeus) and your new host if not yet. Ask devops to add your new node to jenkins config with the user and the folder from _(1)_.
 5) Check that 'python3' link points to python3.8 binary. Check that pip is for python3.8.
 Install the following python3 packs:

@@ -13,11 +13,11 @@ sudo apt install python3.10 python3.10-distutils
 5) See [here](https://pip.pypa.io/en/stable/installation/) and install pip for python3.10. Get requirements.txt from the repo with tests. Install the following python3 packs:
 ```
 pip config set global.break-system-packages true # for Ubuntu 24.04
-pip install wheel setuptools
+pip install wheel setuptools PyYAML --upgrade
 pip install docker==6.1.3 docker-compose
 pip install -r requirements.txt
 ```
-6) Create symlink `~/.local/bin/python3` for `python3.10` and `nosetests3` to the installed `nosetests` binary.
+6) Create symlink `~/.local/bin/python3` for `python3.10` and `~/.local/bin/nosetests3` to the installed `nosetests-3.10` binary.
 Implement [post-installation steps](https://docs.docker.com/engine/install/linux-postinstall/) for docker
-7) Copy actual postgress dbdump into `~/jenkins/static`
+7) Copy actual postgress dbdump and `zz-updatepasswords.sql` into `~/jenkins/static`
 8) Try to start jenkins job on new node
